@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-03T02:36:12.230Z",
+  "generatedAt": "2026-12-04T04:30:51.990Z",
   "stats": {
-    "from": "2026-11-26T00:00:00.000Z",
-    "to": "2026-12-03T00:00:00.000Z",
-    "contributions": 3043,
-    "users": 323,
+    "from": "2026-11-27T00:00:00.000Z",
+    "to": "2026-12-04T00:00:00.000Z",
+    "contributions": 2009,
+    "users": 319,
     "organizations": 1
   },
   "supportersByStory": {
     "184": {
-      "updatedAt": "2026-12-03T02:36:10.546Z",
+      "updatedAt": "2026-12-04T04:30:51.083Z",
       "logos": []
     },
     "220": {
-      "updatedAt": "2026-12-03T02:36:08.358Z",
+      "updatedAt": "2026-12-04T04:30:48.783Z",
       "logos": []
     },
     "342": {
-      "updatedAt": "2026-12-03T02:36:08.911Z",
+      "updatedAt": "2026-12-04T04:30:49.705Z",
       "logos": [
         {
           "id": "609f359d-25a1-465e-9959-77a606613e3b",
@@ -57,19 +57,37 @@
         }
       ]
     },
-    "382": {
-      "updatedAt": "2026-12-03T02:36:11.666Z",
+    "469": {
+      "updatedAt": "2026-12-04T04:30:49.248Z",
       "logos": [
         {
-          "id": "a0ef931f-753b-4be8-b635-f9edbd63b071",
-          "username": "John",
+          "id": "d82c2be2-77ca-4123-acc7-317770a3513f",
+          "username": "aternio",
           "type": "organization",
-          "profileImageUrl": "https://sumthing-cdn.com/users/a0ef931f-753b-4be8-b635-f9edbd63b071/profile-picture"
+          "profileImageUrl": "https://sumthing-cdn.com/users/d82c2be2-77ca-4123-acc7-317770a3513f/profile-picture"
+        },
+        {
+          "id": "28e2f18c-e950-48ae-be4f-bb596e39bb19",
+          "username": "TIAS Business School",
+          "type": "organization",
+          "profileImageUrl": "https://sumthing-cdn.com/users/28e2f18c-e950-48ae-be4f-bb596e39bb19/profile-picture"
+        },
+        {
+          "id": "cce3f109-9509-403a-a91a-4f2cecbc7170",
+          "username": "Expat Mortgages",
+          "type": "organization",
+          "profileImageUrl": "https://sumthing-cdn.com/users/cce3f109-9509-403a-a91a-4f2cecbc7170/profile-picture"
+        },
+        {
+          "id": "e3b3edd5-94ed-415c-a84b-ec4f5e1dd473",
+          "username": "MR MARVIS",
+          "type": "organization",
+          "profileImageUrl": "https://sumthing-cdn.com/users/e3b3edd5-94ed-415c-a84b-ec4f5e1dd473/profile-picture"
         }
       ]
     },
     "594": {
-      "updatedAt": "2026-12-03T02:36:12.230Z",
+      "updatedAt": "2026-12-04T04:30:51.989Z",
       "logos": [
         {
           "id": "be5c96f5-78fc-4155-82ab-4576facd257f",
@@ -80,7 +98,7 @@
       ]
     },
     "595": {
-      "updatedAt": "2026-12-03T02:36:09.504Z",
+      "updatedAt": "2026-12-04T04:30:50.194Z",
       "logos": [
         {
           "id": "7425feb4-0556-4c46-82cf-6dbe70250d4f",
@@ -120,12 +138,25 @@
         }
       ]
     },
-    "615": {
-      "updatedAt": "2026-12-03T02:36:11.098Z",
-      "logos": []
+    "618": {
+      "updatedAt": "2026-12-04T04:30:51.542Z",
+      "logos": [
+        {
+          "id": "13f5c2d1-58bc-4020-add4-aff409e20817",
+          "username": "Otaha Activewear",
+          "type": "organization",
+          "profileImageUrl": "https://sumthing-cdn.com/users/13f5c2d1-58bc-4020-add4-aff409e20817/profile-picture"
+        },
+        {
+          "id": "a0ef931f-753b-4be8-b635-f9edbd63b071",
+          "username": "John",
+          "type": "organization",
+          "profileImageUrl": "https://sumthing-cdn.com/users/a0ef931f-753b-4be8-b635-f9edbd63b071/profile-picture"
+        }
+      ]
     },
     "628": {
-      "updatedAt": "2026-12-03T02:36:10.035Z",
+      "updatedAt": "2026-12-04T04:30:50.642Z",
       "logos": []
     }
   }
