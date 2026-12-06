@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-05T18:08:25.460Z",
+  "generatedAt": "2026-12-06T00:13:50.601Z",
   "stats": {
-    "from": "2026-11-28T00:00:00.000Z",
-    "to": "2026-12-05T00:00:00.000Z",
-    "contributions": 869,
-    "users": 37,
+    "from": "2026-11-29T00:00:00.000Z",
+    "to": "2026-12-06T00:00:00.000Z",
+    "contributions": 856,
+    "users": 38,
     "organizations": 2
   },
   "supportersByStory": {
@@ -128,7 +128,7 @@
       "logos": []
     },
     "635": {
-      "updatedAt": "2026-12-04T22:35:02.317Z",
+      "updatedAt": "2026-12-06T00:13:50.601Z",
       "logos": [
         {
           "id": "8838ac2f-0f05-4dc3-8936-80450ddba538",
