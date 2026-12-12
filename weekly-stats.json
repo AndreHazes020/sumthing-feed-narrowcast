@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-11T07:39:35.204Z",
+  "generatedAt": "2026-12-12T02:34:44.971Z",
   "stats": {
-    "from": "2026-12-04T00:00:00.000Z",
-    "to": "2026-12-11T00:00:00.000Z",
-    "contributions": 3564,
-    "users": 138,
-    "organizations": 2
+    "from": "2026-12-05T00:00:00.000Z",
+    "to": "2026-12-12T00:00:00.000Z",
+    "contributions": 3609,
+    "users": 145,
+    "organizations": 1
   },
   "supportersByStory": {
     "184": {
-      "updatedAt": "2026-12-10T14:34:10.607Z",
+      "updatedAt": "2026-12-12T02:34:43.911Z",
       "logos": []
     },
     "220": {
-      "updatedAt": "2026-12-10T14:34:09.710Z",
+      "updatedAt": "2026-12-12T02:34:43.000Z",
       "logos": []
     },
     "342": {
-      "updatedAt": "2026-12-10T14:34:11.061Z",
+      "updatedAt": "2026-12-12T02:34:44.379Z",
       "logos": [
         {
           "id": "609f359d-25a1-465e-9959-77a606613e3b",
@@ -58,7 +58,7 @@
       ]
     },
     "464": {
-      "updatedAt": "2026-12-10T14:34:08.646Z",
+      "updatedAt": "2026-12-12T02:34:41.691Z",
       "logos": [
         {
           "id": "fc3467d2-cf99-4747-97c5-07dba66106ab",
@@ -92,25 +92,37 @@
         }
       ]
     },
-    "510": {
-      "updatedAt": "2026-12-10T14:34:10.164Z",
+    "469": {
+      "updatedAt": "2026-12-12T02:34:43.473Z",
       "logos": [
         {
-          "id": "b8d349de-c148-4b16-a7cf-133950153b01",
-          "username": "Van Lanschot Kempen",
+          "id": "d82c2be2-77ca-4123-acc7-317770a3513f",
+          "username": "aternio",
           "type": "organization",
-          "profileImageUrl": "https://sumthing-cdn.com/users/b8d349de-c148-4b16-a7cf-133950153b01/profile-picture"
+          "profileImageUrl": "https://sumthing-cdn.com/users/d82c2be2-77ca-4123-acc7-317770a3513f/profile-picture"
         },
         {
-          "id": "7c40a8be-ead1-4bbc-8936-f8cf74e784bf",
-          "username": "Albelli",
+          "id": "28e2f18c-e950-48ae-be4f-bb596e39bb19",
+          "username": "TIAS Business School",
           "type": "organization",
-          "profileImageUrl": "https://sumthing-cdn.com/users/7c40a8be-ead1-4bbc-8936-f8cf74e784bf/profile-picture"
+          "profileImageUrl": "https://sumthing-cdn.com/users/28e2f18c-e950-48ae-be4f-bb596e39bb19/profile-picture"
+        },
+        {
+          "id": "cce3f109-9509-403a-a91a-4f2cecbc7170",
+          "username": "Expat Mortgages",
+          "type": "organization",
+          "profileImageUrl": "https://sumthing-cdn.com/users/cce3f109-9509-403a-a91a-4f2cecbc7170/profile-picture"
+        },
+        {
+          "id": "e3b3edd5-94ed-415c-a84b-ec4f5e1dd473",
+          "username": "MR MARVIS",
+          "type": "organization",
+          "profileImageUrl": "https://sumthing-cdn.com/users/e3b3edd5-94ed-415c-a84b-ec4f5e1dd473/profile-picture"
         }
       ]
     },
     "595": {
-      "updatedAt": "2026-12-10T14:34:11.552Z",
+      "updatedAt": "2026-12-12T02:34:44.971Z",
       "logos": [
         {
           "id": "7425feb4-0556-4c46-82cf-6dbe70250d4f",
@@ -151,7 +163,7 @@
       ]
     },
     "635": {
-      "updatedAt": "2026-12-10T14:34:09.257Z",
+      "updatedAt": "2026-12-12T02:34:42.550Z",
       "logos": [
         {
           "id": "8838ac2f-0f05-4dc3-8936-80450ddba538",
