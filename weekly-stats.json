@@ -1,61 +1,20 @@
 {
-  "generatedAt": "2026-12-14T19:34:55.574Z",
+  "generatedAt": "2026-12-15T15:28:55.057Z",
   "stats": {
-    "from": "2026-12-07T00:00:00.000Z",
-    "to": "2026-12-14T00:00:00.000Z",
-    "contributions": 3601,
-    "users": 147,
+    "from": "2026-12-08T00:00:00.000Z",
+    "to": "2026-12-15T00:00:00.000Z",
+    "contributions": 3599,
+    "users": 141,
     "organizations": 1
   },
   "supportersByStory": {
-    "184": {
-      "updatedAt": "2026-12-14T19:34:54.615Z",
+    "187": {
+      "updatedAt": "2026-12-15T15:28:54.600Z",
       "logos": []
     },
     "220": {
       "updatedAt": "2026-12-14T19:34:53.693Z",
       "logos": []
-    },
-    "342": {
-      "updatedAt": "2026-12-14T19:34:55.080Z",
-      "logos": [
-        {
-          "id": "609f359d-25a1-465e-9959-77a606613e3b",
-          "username": "KPMG Nederland",
-          "type": "organization",
-          "profileImageUrl": "https://sumthing-cdn.com/users/609f359d-25a1-465e-9959-77a606613e3b/profile-picture"
-        },
-        {
-          "id": "250023e7-cb9a-4574-85f5-7b13858512d1",
-          "username": "De Roos",
-          "type": "organization",
-          "profileImageUrl": "https://sumthing-cdn.com/users/250023e7-cb9a-4574-85f5-7b13858512d1/profile-picture"
-        },
-        {
-          "id": "2976d570-4e54-4da4-81a0-6dd028026e24",
-          "username": "The Saban Company B.V.",
-          "type": "organization",
-          "profileImageUrl": "https://sumthing-cdn.com/users/2976d570-4e54-4da4-81a0-6dd028026e24/profile-picture"
-        },
-        {
-          "id": "6a3a2d41-7af7-48e3-9ef8-38aa232caf19",
-          "username": "Amazon Web Services",
-          "type": "organization",
-          "profileImageUrl": "https://sumthing-cdn.com/users/6a3a2d41-7af7-48e3-9ef8-38aa232caf19/profile-picture"
-        },
-        {
-          "id": "671ce9e3-7bfb-40e8-9fda-5b2f47c4e50a",
-          "username": "Lasting Legal",
-          "type": "organization",
-          "profileImageUrl": "https://sumthing-cdn.com/users/671ce9e3-7bfb-40e8-9fda-5b2f47c4e50a/profile-picture"
-        },
-        {
-          "id": "a4e0574c-038c-4237-a242-47c8dc41fd3c",
-          "username": "Jasper",
-          "type": "organization",
-          "profileImageUrl": "https://sumthing-cdn.com/users/a4e0574c-038c-4237-a242-47c8dc41fd3c/profile-picture"
-        }
-      ]
     },
     "464": {
       "updatedAt": "2026-12-14T19:34:52.627Z",
@@ -121,46 +80,9 @@
         }
       ]
     },
-    "595": {
-      "updatedAt": "2026-12-14T19:34:55.574Z",
-      "logos": [
-        {
-          "id": "7425feb4-0556-4c46-82cf-6dbe70250d4f",
-          "username": "Visker Interieurbouw B.V.",
-          "type": "organization",
-          "profileImageUrl": "https://sumthing-cdn.com/users/7425feb4-0556-4c46-82cf-6dbe70250d4f/profile-picture"
-        },
-        {
-          "id": "32cd4d60-48ad-480c-8954-417a6115a75e",
-          "username": "PK Betonbewerkingstechnieken",
-          "type": "organization",
-          "profileImageUrl": "https://sumthing-cdn.com/users/32cd4d60-48ad-480c-8954-417a6115a75e/profile-picture"
-        },
-        {
-          "id": "682230ef-3bda-4fe2-8140-fd710600cd74",
-          "username": "Mirato Interieur Projecten BV",
-          "type": "organization",
-          "profileImageUrl": "https://sumthing-cdn.com/users/682230ef-3bda-4fe2-8140-fd710600cd74/profile-picture"
-        },
-        {
-          "id": "22508d92-b0bb-42ab-8743-4d725c7b8820",
-          "username": "Lomans Capelle B.V.",
-          "type": "organization",
-          "profileImageUrl": "https://sumthing-cdn.com/users/22508d92-b0bb-42ab-8743-4d725c7b8820/profile-picture"
-        },
-        {
-          "id": "2b903da3-30de-472b-b75e-6e929b78248e",
-          "username": "Lomans Amersfoort B.V.",
-          "type": "organization",
-          "profileImageUrl": "https://sumthing-cdn.com/users/2b903da3-30de-472b-b75e-6e929b78248e/profile-picture"
-        },
-        {
-          "id": "e3c759e6-31fe-40b6-9d81-002c6008cd9f",
-          "username": "G&P Afbouw B.V.",
-          "type": "organization",
-          "profileImageUrl": "https://sumthing-cdn.com/users/e3c759e6-31fe-40b6-9d81-002c6008cd9f/profile-picture"
-        }
-      ]
+    "627": {
+      "updatedAt": "2026-12-15T15:28:55.056Z",
+      "logos": []
     },
     "635": {
       "updatedAt": "2026-12-14T19:34:53.231Z",
@@ -200,6 +122,17 @@
           "username": "B Conscious",
           "type": "organization",
           "profileImageUrl": "https://sumthing-cdn.com/users/8cb98d79-0a92-4f85-af07-2133f00c514c/profile-picture"
+        }
+      ]
+    },
+    "637": {
+      "updatedAt": "2026-12-15T15:28:54.127Z",
+      "logos": [
+        {
+          "id": "e3b3edd5-94ed-415c-a84b-ec4f5e1dd473",
+          "username": "MR MARVIS",
+          "type": "organization",
+          "profileImageUrl": "https://sumthing-cdn.com/users/e3b3edd5-94ed-415c-a84b-ec4f5e1dd473/profile-picture"
         }
       ]
     }
