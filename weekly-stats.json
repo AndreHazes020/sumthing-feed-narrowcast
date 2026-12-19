@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T09:23:38.238Z",
+  "generatedAt": "2026-12-19T17:10:58.342Z",
   "stats": {
     "from": "2026-12-12T00:00:00.000Z",
     "to": "2026-12-19T00:00:00.000Z",
@@ -13,11 +13,11 @@
       "logos": []
     },
     "220": {
-      "updatedAt": "2026-12-18T12:58:00.568Z",
+      "updatedAt": "2026-12-19T17:10:57.874Z",
       "logos": []
     },
     "464": {
-      "updatedAt": "2026-12-18T12:57:59.525Z",
+      "updatedAt": "2026-12-19T17:10:56.790Z",
       "logos": [
         {
           "id": "fc3467d2-cf99-4747-97c5-07dba66106ab",
@@ -52,7 +52,7 @@
       ]
     },
     "469": {
-      "updatedAt": "2026-12-18T12:58:01.020Z",
+      "updatedAt": "2026-12-19T17:10:58.342Z",
       "logos": [
         {
           "id": "d82c2be2-77ca-4123-acc7-317770a3513f",
@@ -85,7 +85,7 @@
       "logos": []
     },
     "635": {
-      "updatedAt": "2026-12-18T12:58:00.119Z",
+      "updatedAt": "2026-12-19T17:10:57.409Z",
       "logos": [
         {
           "id": "8838ac2f-0f05-4dc3-8936-80450ddba538",
@@ -101,7 +101,7 @@
         },
         {
           "id": "50656aa1-929e-4b3a-a8d5-a658f51ee276",
-          "username": "Justnimbus",
+          "username": "JustNimbus",
           "type": "organization",
           "profileImageUrl": "https://sumthing-cdn.com/users/50656aa1-929e-4b3a-a8d5-a658f51ee276/profile-picture"
         },
