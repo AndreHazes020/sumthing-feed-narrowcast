@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T10:50:13.336Z",
+  "generatedAt": "2026-12-21T21:09:02.303Z",
   "stats": {
     "from": "2026-12-14T00:00:00.000Z",
     "to": "2026-12-21T00:00:00.000Z",
@@ -13,11 +13,11 @@
       "logos": []
     },
     "220": {
-      "updatedAt": "2026-12-20T19:23:40.473Z",
+      "updatedAt": "2026-12-21T21:09:01.820Z",
       "logos": []
     },
     "464": {
-      "updatedAt": "2026-12-20T19:23:39.239Z",
+      "updatedAt": "2026-12-21T21:09:00.713Z",
       "logos": [
         {
           "id": "fc3467d2-cf99-4747-97c5-07dba66106ab",
@@ -51,41 +51,33 @@
         }
       ]
     },
-    "469": {
-      "updatedAt": "2026-12-20T19:23:40.999Z",
+    "510": {
+      "updatedAt": "2026-12-21T21:09:02.303Z",
       "logos": [
         {
-          "id": "d82c2be2-77ca-4123-acc7-317770a3513f",
-          "username": "aternio",
+          "id": "b8d349de-c148-4b16-a7cf-133950153b01",
+          "username": "Van Lanschot Kempen",
           "type": "organization",
-          "profileImageUrl": "https://sumthing-cdn.com/users/d82c2be2-77ca-4123-acc7-317770a3513f/profile-picture"
+          "profileImageUrl": "https://sumthing-cdn.com/users/b8d349de-c148-4b16-a7cf-133950153b01/profile-picture"
         },
         {
-          "id": "28e2f18c-e950-48ae-be4f-bb596e39bb19",
-          "username": "TIAS Business School",
+          "id": "7c40a8be-ead1-4bbc-8936-f8cf74e784bf",
+          "username": "Albelli",
           "type": "organization",
-          "profileImageUrl": "https://sumthing-cdn.com/users/28e2f18c-e950-48ae-be4f-bb596e39bb19/profile-picture"
-        },
-        {
-          "id": "cce3f109-9509-403a-a91a-4f2cecbc7170",
-          "username": "Expat Mortgages",
-          "type": "organization",
-          "profileImageUrl": "https://sumthing-cdn.com/users/cce3f109-9509-403a-a91a-4f2cecbc7170/profile-picture"
-        },
-        {
-          "id": "e3b3edd5-94ed-415c-a84b-ec4f5e1dd473",
-          "username": "MR MARVIS",
-          "type": "organization",
-          "profileImageUrl": "https://sumthing-cdn.com/users/e3b3edd5-94ed-415c-a84b-ec4f5e1dd473/profile-picture"
+          "profileImageUrl": "https://sumthing-cdn.com/users/7c40a8be-ead1-4bbc-8936-f8cf74e784bf/profile-picture"
         }
       ]
+    },
+    "514": {
+      "updatedAt": "2026-12-21T21:09:00.227Z",
+      "logos": []
     },
     "627": {
       "updatedAt": "2026-12-21T10:50:13.336Z",
       "logos": []
     },
     "635": {
-      "updatedAt": "2026-12-20T19:23:39.909Z",
+      "updatedAt": "2026-12-21T21:09:01.352Z",
       "logos": [
         {
           "id": "8838ac2f-0f05-4dc3-8936-80450ddba538",
